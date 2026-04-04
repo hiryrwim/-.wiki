@@ -61,11 +61,6 @@ Welcome to the - wiki!
 <img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/bd705db2-59d4-4956-82b6-278f8f20c0ce" />
 ---
 
-### Стратегии тестирования:
-[Ссылка на страницу с тест-кейсами или Unit-тестами]
-
----
-
 ### 
 Создание и организация репозитория на GitHub (Шестопал Алексей)
 1. Создание диаграммы Use-case (Жуков Станислав)
